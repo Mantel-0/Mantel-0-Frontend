@@ -42,3 +42,28 @@ mantel0-frontend/
 │   └── services/
 ├── .gitignore
 └── README.md
+```
+---
+
+## 👥 Autores
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://github.com/NereaV04">
+        <img src="https://github.com/NereaV04.png" width="100px;" style="border-radius: 50%" alt="Avatar Nerea"/><br />
+        <sub><b>Nerea</b></sub>
+      </a><br />
+    </td>
+    <td align="center">
+      <a href="https://github.com/LauraLG2000">
+        <img src="https://github.com/LauraLG2000.png" width="100px;" style="border-radius: 50%" alt="Avatar Laura"/><br />
+        <sub><b>Laura</b></sub>
+      </a><br />
+    </td>
+  </tr>
+</table>
+
+🏆 **Créditos**
+
+Este proyecto fue ideado y desarrollado como parte de la entrega para el Proyecto Final de Grado de **2º DAW**
